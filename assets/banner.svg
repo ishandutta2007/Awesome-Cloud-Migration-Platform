@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111c3a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- Animated Glowing Orbs (Background Layer) -->
+  <circle cx="200" cy="100" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;260;200" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="100;140;100" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1000" cy="220" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="1000;940;1000" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="220;180;220" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Migration Flow Lines (Background Layer, subtle) -->
+  <g stroke="url(#accentGrad)" stroke-width="2" fill="none" opacity="0.35">
+    <path d="M 60 270 Q 350 220 600 265 T 1140 255" stroke-dasharray="10 8">
+      <animate attributeName="stroke-dashoffset" from="100" to="0" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 55 Q 400 95 700 50 T 1140 65" stroke-dasharray="8 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="100" dur="5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Floating Data Nodes (Left & Right edges, away from center text) -->
+  <g opacity="0.7">
+    <circle cx="110" cy="160" r="6" fill="#38bdf8">
+      <animate attributeName="r" values="5;8;5" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1090" cy="160" r="6" fill="#c084fc">
+      <animate attributeName="r" values="5;8;5" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, unobstructed) -->
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="135" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="0.5">
+      Awesome Cloud Migration Platform
+    </text>
+    <text x="600" y="180" font-size="20" font-weight="500" fill="#cbd5e1">
+      Curated SaaS Replication Engines, Open-Source Migration Tools &amp; Zero-Downtime CDC
+    </text>
+
+    <!-- Feature Pills (Below subtitle, non-overlapping) -->
+    <g transform="translate(600, 228)">
+      <rect x="-340" y="-16" width="155" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+      <text x="-262" y="5" font-size="13" font-weight="600" fill="#38bdf8">Lift &amp; Shift VMs</text>
+
+      <rect x="-165" y="-16" width="160" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-width="1.2"/>
+      <text x="-85" y="5" font-size="13" font-weight="600" fill="#818cf8">Kubernetes &amp; Velero</text>
+
+      <rect x="15" y="-16" width="155" height="32" rx="16" fill="#1e293b" stroke="#c084fc" stroke-width="1.2"/>
+      <text x="92" y="5" font-size="13" font-weight="600" fill="#c084fc">Zero-Downtime CDC</text>
+
+      <rect x="190" y="-16" width="150" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+      <text x="265" y="5" font-size="13" font-weight="600" fill="#34d399">Cloud Storage Sync</text>
+    </g>
+  </g>
+</svg>
