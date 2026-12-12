@@ -164,13 +164,17 @@ Below is a detailed comparison of commercial Cloud Migration Platforms, Block-Le
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Migration-Platform&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-Migration-Platform&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Migration-Platform&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Migration-Platform&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list helpful, please consider giving it a ⭐ on GitHub and sharing it with your DevOps, SRE, and Cloud Architecture teams!
+Thank you for exploring **Awesome-Cloud-Migration-Platform**! 🙏 If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your DevOps, SRE, and Cloud Architecture teams
+- ☕ **[Sponsor / Buy me a coffee on GitHub Sponsors](https://github.com/sponsors/ishandutta2007)**
 
 ## 🤝 How to Contribute
 
