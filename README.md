@@ -182,4 +182,4 @@ Contributions are welcome! Please feel free to submit a Pull Request to add new 
 
 ## ⚖️ Disclaimer
 
-Pricing, valuations, and star counts are based on publicly available information and are subject to change. Always verify current licensing terms directly with the respective vendors.
+Pricing, valuations, and Stars_Counts are based on publicly available information and are subject to change. Always verify current licensing terms directly with the respective vendors.
